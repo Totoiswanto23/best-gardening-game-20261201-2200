@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout Valley — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2e4a2f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    image-rendering: auto; background: #7cc46a;
+    cursor: pointer;
+  }
+  #hint {
+    color: #dcedc8; font: 13px system-ui, sans-serif; text-align: center;
+    padding: 6px 0; margin: 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="hint">Sprout Valley — click a bed to plant or water, 1-4 pick a seed, E ends the day, P pauses.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
